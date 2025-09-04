@@ -12,22 +12,22 @@ ETL Pipeline Data Fashion Dicoding adalah proyek yang bertujuan untuk mengambil 
 Petumbuhan perdagangan dalam bidang fashion dan design meningkat pesat. Hal ini menyebabkan banyak sekali kompetitor yang mahir mahir memainkan Harga, promo, hingga model baju baru. Menanggapi kejadian tersebut perusahaan perlu untuk melakukan penelitian terhadap harga produk kompetitor yang relevan yaitu Fashion Studio yang kerap merilis berbagai produk fashion, seperti kaos oblong (t-shirt), celana (pants), jaket (jacket), hingga pakaian luar (outerwear).
 
 ## Struktur Proyek 
-📁 submission-pemda/
-├── 📁 tests
-│   ├── test_extract.py
-│   ├── test_transform.py
-│   └── test_load.py
-├── 📁 utils
-│   ├── extract.py
-│   ├── transform.py
-│   ├── load.py
-├── 📁 result-evident
-├── main.py
-├── requirements.txt
-├── submission.txt
-├── products.csv
-├── data_scrape.csv
-├── .coverage
+📁 submission-pemda/ </ br>
+├── 📁 tests</ br>
+│   ├── test_extract.py</ br>
+│   ├── test_transform.py</ br>
+│   └── test_load.py</ br>
+├── 📁 utils</ br>
+│   ├── extract.py</ br>
+│   ├── transform.py</ br>
+│   ├── load.py</ br>
+├── 📁 result-evident</ br>
+├── main.py</ br>
+├── requirements.txt</ br>
+├── submission.txt</ br>
+├── products.csv</ br>
+├── data_scrape.csv</ br>
+├── .coverage</ br>
 
 ## Persyaratan awal
 - Python 3.6 atau lebih
